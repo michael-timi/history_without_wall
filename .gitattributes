@@ -1,0 +1,28 @@
+# Normalize line endings to LF for text; leave binaries alone.
+* text=auto eol=lf
+
+# Explicit text types
+*.py    text diff=python
+*.md    text
+*.sh    text eol=lf
+*.json  text
+*.txt   text
+*.yml   text
+*.yaml  text
+
+# Binary assets — never diff or merge.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.mp4  binary
+*.mp3  binary
+*.wav  binary
+*.mov  binary
+*.mkv  binary
+*.pdf  binary
+*.zip  binary
+
+# Mark large brand assets so GitHub renders them sensibly
+assets/*.png  binary

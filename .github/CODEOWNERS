@@ -1,0 +1,10 @@
+# Default owner for everything in this repo.
+# All PRs require review from this user.
+*   @michael-timi
+
+# Extra-sensitive files: explicit ownership, no overrides.
+.env.example     @michael-timi
+.gitignore       @michael-timi
+SECURITY.md      @michael-timi
+LICENSE          @michael-timi
+.github/         @michael-timi

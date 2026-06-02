@@ -1,0 +1,103 @@
+# =============================================================
+# History Without Walls — .gitignore
+# Anything that could leak credentials, anything machine-generated,
+# and anything multi-GB belongs here.
+# =============================================================
+
+# --- Secrets & credentials (NEVER commit) ---
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+secrets.*
+credentials.*
+client_secret*.json
+client_secrets.json
+token.json
+*token*.json
+service-account*.json
+service_account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+*.crt
+*.cert
+.aws/
+.gcloud/
+
+# --- Per-episode build artifacts ---
+# Reproducible from scripts/*.md + scenes.json; don't bloat git.
+out/
+work/
+tmp/
+temp/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.mkv
+*.flac
+*.aac
+*.webm
+# But DO keep brand graphics:
+!assets/**
+
+# --- Cached image generations ---
+# Stills cached by prompt hash so re-renders don't re-bill fal.ai.
+# Cache lives in out/ which is already ignored, but explicit just in case.
+stills_cache/
+.cache/
+
+# --- Python ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.python-version
+
+# --- Node (in case any tooling slips in) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- macOS / Windows / Linux noise ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+*~
+
+# --- IDE / editor ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.sublime-*
+.cursor/
+
+# --- Logs ---
+*.log
+logs/
